@@ -136,23 +136,21 @@ An interactive dashboard was built using **Streamlit** to visualize insights dyn
 
 ```bash
 streamlit run app/streamlit_app.py
+```
 
 ---
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-Python
+-Python
+- Pandas – Data manipulation and aggregation
+- Matplotlib – Data visualization
+- Streamlit – Interactive dashboard
+- Git & GitHub – Version control
 
-Pandas – Data manipulation and aggregation
-
-Matplotlib – Data visualization
-
-Streamlit – Interactive dashboard
-
-Git & GitHub – Version control
-
-👤 Author
+### 👤 Author
 
 - Meet Modi
 - B.Tech Computer Engineering
 - Aspiring Data Analyst / Data Scientist
+
